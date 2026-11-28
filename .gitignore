@@ -4,3 +4,11 @@ data/
 *.pt
 *.pth
 checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
