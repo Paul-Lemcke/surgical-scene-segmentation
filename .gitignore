@@ -1,0 +1,6 @@
+
+# Daten (Lizenz: nicht weiterverbreiten) und Modellgewichte
+data/
+*.pt
+*.pth
+checkpoints/
